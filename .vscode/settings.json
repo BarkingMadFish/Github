@@ -1,0 +1,10 @@
+{
+  "sqltools.connections": [
+    {
+      "name": "Marine PMS",
+      "driver": "SQLite",
+      "database": "./marine-pms-db/pms.db"
+    }
+  ],
+  "sqltools.useNodeRuntime": "/opt/homebrew/bin/node"
+}
